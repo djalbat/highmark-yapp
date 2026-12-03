@@ -1,7 +1,7 @@
 {
   "name": "highmark-yapp",
   "author": "James Smith",
-  "version": "2.0.501",
+  "version": "2.0.502",
   "license": "MIT, Anti-996",
   "homepage": "https://github.com/djalbat/highmark-uapp",
   "description": "Highmark with Yapp listings.",
@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "easy": "^25.1.2",
-    "highmark-markdown": "^1.2.272",
-    "yapp": "^5.1.449"
+    "highmark-markdown": "^1.2.274",
+    "yapp": "^5.1.450"
   },
   "devDependencies": {
     "@swc/core": "1.13.20",
